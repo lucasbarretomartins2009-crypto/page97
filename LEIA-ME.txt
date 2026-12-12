@@ -1,0 +1,8 @@
+PAJÉ 97 MOTOS
+1. Dados (WhatsApp, endereço, horário, mapa): js/config.js
+2. Serviços e textos: index.html
+3. Fotos: coloque em assets/img/ com os nomes hero.jpg, galeria-1.jpg a galeria-4.jpg
+   (JPG ou WebP convertido para .jpg; hero até ~1600px / 200 KB, galeria até ~1000px).
+   Aparecem automaticamente. Use só fotos próprias ou com licença.
+4. Publicação: envie a pasta inteira para qualquer hospedagem estática.
+   Depois de ter o domínio, troque og:image no index.html pela URL completa.
