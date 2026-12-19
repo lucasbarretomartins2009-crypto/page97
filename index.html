@@ -8,7 +8,12 @@
 <meta name="theme-color" content="#0c0d10">
 <meta property="og:title" content="Pajé 97 Motos">
 <meta property="og:image" content="assets/img/logo.png">
-<link rel="icon" href="assets/img/logo.png">
+<link rel="icon" href="assets/favicon/favicon.ico" sizes="48x48">
+<link rel="icon" href="assets/favicon/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="assets/favicon/favicon-16x16.png" type="image/png" sizes="16x16">
+<link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;600&family=Montserrat:ital,wght@1,800;1,900&display=swap">
 <link rel="stylesheet" href="css/style.css">
@@ -16,7 +21,7 @@
 <body>
 <a class="skip" href="#main">Pular para o conteúdo</a>
 <header class="top">
- <a class="brand" href="#inicio"><img src="assets/img/logo.png" alt="Pajé 97 Motos" width="124" height="64"><span aria-hidden="true">Oficina<br>de motos</span></a>
+ <a class="brand" href="#inicio"><img src="assets/img/logo.webp" alt="Pajé 97 Motos" width="124" height="64" fetchpriority="high" decoding="async"><span aria-hidden="true">Oficina<br>de motos</span></a>
  <button class="burger" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><i></i><i></i><i></i></button>
  <nav id="menu" aria-label="Principal">
   <div class="links"><a href="#inicio">Início</a><a href="#servicos">Serviços</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a><span class="ind" aria-hidden="true"></span></div>
@@ -44,7 +49,7 @@
 </section>
 <section id="galeria" class="wrap">
  <h2>Na oficina</h2><p class="lead">Espaço reservado para as fotos reais.</p>
- <div class="gallery"><figure class="reveal"><div class="photo" style="--img:url(../assets/img/galeria-1.jpg)"></div><figcaption>A oficina</figcaption></figure><figure class="reveal"><div class="photo" style="--img:url(../assets/img/galeria-2.jpg)"></div><figcaption>Serviço em andamento</figcaption></figure><figure class="reveal"><div class="photo" style="--img:url(../assets/img/galeria-3.jpg)"></div><figcaption>Detalhes do motor</figcaption></figure><figure class="reveal"><div class="photo" style="--img:url(../assets/img/galeria-4.jpg)"></div><figcaption>Moto pronta</figcaption></figure></div>
+ <div class="gallery"><figure class="reveal"><div class="photo" style="--img:var(--g1)"></div><figcaption>A oficina</figcaption></figure><figure class="reveal"><div class="photo" style="--img:var(--g2)"></div><figcaption>Serviço em andamento</figcaption></figure><figure class="reveal"><div class="photo" style="--img:var(--g3)"></div><figcaption>Detalhes do motor</figcaption></figure><figure class="reveal"><div class="photo" style="--img:var(--g4)"></div><figcaption>Moto pronta</figcaption></figure></div>
 </section>
 <section id="contato" class="wrap split">
  <div><h2>Fale com a oficina</h2><p class="lead">Conte o modelo da moto e o que está acontecendo.</p>
@@ -54,11 +59,11 @@
   <div class="map" id="mapa">Mapa em breve</div></div>
 </section>
 </main>
-<footer><div class="wrap foot"><img src="assets/img/logo.png" alt="Pajé 97 Motos" width="140" height="72" loading="lazy">
+<footer><div class="wrap foot"><img src="assets/img/logo.webp" alt="Pajé 97 Motos" width="140" height="72" loading="lazy" decoding="async">
  <nav aria-label="Rodapé"><a href="#inicio">Início</a><a href="#servicos">Serviços</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a><a href="https://www.instagram.com/paje97.motos/" target="_blank" rel="noopener">Instagram</a></nav>
  <p><span data-info="endereco">Endereço em breve</span><br><span data-info="horario">Horário em breve</span></p>
  <p>© <span id="ano">2026</span> Pajé 97 Motos. Todos os direitos reservados.</p></div></footer>
 <a class="float" data-wa href="#contato" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.65-4.95A9 9 0 1 1 7.95 19.35Z"/><path class="fone" d="M9.2 7.6c.3 0 .6 0 .8.5l.8 1.9-.7 1c.8 1.6 1.9 2.7 3.5 3.5l.8-1 2 .9c0 1.5-1.2 2.2-2.4 2.1-3.3-.4-6.5-3.6-6.8-6.4 0-1.3.9-2.5 2-2.5z"/></svg></a>
-<script src="js/config.js"></script>
-<script src="js/main.js"></script>
+<script defer src="js/config.js"></script>
+<script defer src="js/main.js"></script>
 </body></html>

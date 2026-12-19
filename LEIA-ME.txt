@@ -1,8 +1,12 @@
 PAJÉ 97 MOTOS
 1. Dados (WhatsApp, endereço, horário, mapa): js/config.js
 2. Serviços e textos: index.html
-3. Fotos: coloque em assets/img/ com os nomes hero.jpg, galeria-1.jpg a galeria-4.jpg
-   (JPG ou WebP convertido para .jpg; hero até ~1600px / 200 KB, galeria até ~1000px).
-   Aparecem automaticamente. Use só fotos próprias ou com licença.
-4. Publicação: envie a pasta inteira para qualquer hospedagem estática.
-   Depois de ter o domínio, troque og:image no index.html pela URL completa.
+3. Fotos (WebP, qualidade ~80): salve em assets/img/ e ligue no topo de css/style.css, trocando none por url(...):
+   --hero-img: url(../assets/img/hero.webp)   (até 1600px de largura, ~150 KB)
+   --g1 a --g4: url(../assets/img/galeria-1.webp)  (até 1000px, ~80 KB cada)
+   Com a foto do topo pronta, adicione no <head> do index.html:
+   <link rel="preload" as="image" href="assets/img/hero.webp" fetchpriority="high">
+   Use só fotos próprias ou com licença.
+4. Favicon: assets/favicon/ (a cópia favicon.ico na raiz atende navegadores que pedem /favicon.ico).
+5. Publicação: envie a pasta inteira para qualquer hospedagem estática.
+   Quando tiver o domínio, troque og:image no index.html pela URL completa.
